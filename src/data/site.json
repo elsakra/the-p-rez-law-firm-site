@@ -1,0 +1,84 @@
+{
+  "company": {
+    "name": "The Pérez Law Firm, LLC",
+    "tagline": "Justice for the Injured",
+    "description": "The Pérez Law Firm represents those injured by the negligence or wrongdoing of others. We specialize in personal injury law and civil litigation, including wrongful death cases, medical malpractice, business litigation, truck accidents, premises liability, car accidents, and more. Michael Pérez has over 20 years of experience litigating civil lawsuits in state and federal courts and has obtained millions of dollars in settlements for his clients.",
+    "phone": "(404) 480-4299",
+    "email": "info@perezfirmllc.com",
+    "address": "3575 Piedmont Road, NE Bldg. 15-L130 Atlanta, GA 30305",
+    "hours": null
+  },
+  "branding": {
+    "logo": "https://res.cloudinary.com/dil14r8je/image/upload/v1769108070/auto-site-builder/The%20P%C3%A9rez%20Law%20Firm/image_0.png",
+    "primaryColor": "#1e3a5f",
+    "secondaryColor": null
+  },
+  "hero": {
+    "headline": "Justice for the Injured",
+    "subheadline": "We specialize in personal injury law and civil litigation, including wrongful death cases, medical malpractice, business litigation, truck accidents, premises liability, car accidents, and more.",
+    "cta": {
+      "label": "Request A Consultation",
+      "href": "/contact"
+    },
+    "secondaryCta": null,
+    "backgroundImage": "https://res.cloudinary.com/dil14r8je/image/upload/v1769108068/auto-site-builder/The%20P%C3%A9rez%20Law%20Firm/image_15.jpg",
+    "imageOpacity": 70
+  },
+  "sections": {
+    "about": {
+      "headline": "Atlanta Personal Injury Lawyer",
+      "content": "The Pérez Law Firm represents those injured by the negligence or wrongdoing of others. The firm handles wrongful death, medical malpractice, business litigation, tractor-trailer wrecks, premises liability, car wrecks, and more. Regardless of the type of case, our team will bring to it our experience, passion, and creativity to obtain justice for our clients. Michael Pérez has over 20 years of experience litigating civil lawsuits in state and federal courts. He has obtained millions of dollars in settlements for his clients and has tried cases with other lawyers to obtain multimillion-dollar verdicts.",
+      "image": "https://res.cloudinary.com/dil14r8je/image/upload/v1769108067/auto-site-builder/The%20P%C3%A9rez%20Law%20Firm/image_7.jpg",
+      "values": [
+        {
+          "title": "100% Free Consultations",
+          "description": "We don't charge you anything until we collect for you"
+        },
+        {
+          "title": "Contingency Basis",
+          "description": "You pay nothing unless we recover compensation for your injuries"
+        },
+        {
+          "title": "20+ Years Experience",
+          "description": "Millions of dollars in settlements and multimillion-dollar verdicts"
+        }
+      ]
+    },
+    "services": {
+      "headline": "Practice Areas"
+    },
+    "team": {
+      "headline": "Our Attorneys"
+    },
+    "testimonials": {
+      "headline": "What Our Clients Say"
+    },
+    "contact": {
+      "headline": "Contact Us"
+    }
+  },
+  "navigation": {
+    "items": [
+      {
+        "label": "Home",
+        "href": "/contact"
+      }
+    ],
+    "ctaButton": {
+      "label": "(404) 480-4299",
+      "href": "/contact"
+    }
+  },
+  "footer": {
+    "copyright": "© 2024 The Pérez Law Firm, LLC. All Rights Reserved.",
+    "socialLinks": {
+      "facebook": "https://www.facebook.com/justiceforinjured"
+    }
+  },
+  "seo": {
+    "title": "Home | The Pérez Law Firm, LLC",
+    "description": null
+  },
+  "theme": "light",
+  "vibe": "community"
+}
